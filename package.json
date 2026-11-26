@@ -1,0 +1,41 @@
+{
+  "name": "express_folder_genrater",
+  "version": "1.0.0",
+  "description": "Scaffold Express + Node.js APIs with MongoDB, SQL (Sequelize, Prisma, Knex, TypeORM), or both across minimal, MVC, layered, modular, and production structures.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "express_folder_genrater": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "node ./bin/cli.js"
+  },
+  "keywords": [
+    "express",
+    "nodejs",
+    "mongodb",
+    "mongoose",
+    "sql",
+    "sequelize",
+    "prisma",
+    "knex",
+    "typeorm",
+    "cli",
+    "scaffold",
+    "boilerplate"
+  ],
+  "author": "niteshxe.dev",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
