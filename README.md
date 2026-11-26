@@ -1,4 +1,4 @@
-# express_folder_genrater
+# @niteshxe.dev/express_folder_genrater
 
 CLI & programmatic generator for Express + Node.js APIs and LangChain.js (TypeScript) apps with **No DB**, **MongoDB**, **SQL** (Sequelize, Prisma, Knex, TypeORM), or **Both (Dual-DB)**, plus composable **Redis**, **Rate Limiting**, **BullMQ / RabbitMQ**, and **LangChain.js** support.
 
@@ -18,17 +18,17 @@ CLI & programmatic generator for Express + Node.js APIs and LangChain.js (TypeSc
 
 ### Interactive (Vite-style arrow keys)
 ```bash
-npx express_folder_genrater
+npx @niteshxe.dev/express_folder_genrater
 ```
 
 ### Non-Interactive
 ```bash
-npx express_folder_genrater my-api --structure layered --lang js --db both --orm sequelize --dialect postgres --redis --rate-limit --queue bullmq --ai langchain
+npx @niteshxe.dev/express_folder_genrater my-api --structure layered --lang js --db both --orm sequelize --dialect postgres --redis --rate-limit --queue bullmq --ai langchain
 ```
 
 ### Programmatic
 ```js
-import { generateProject } from 'express_folder_genrater';
+import { generateProject } from '@niteshxe.dev/express_folder_genrater';
 
 await generateProject({
   name: 'my-api',
