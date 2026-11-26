@@ -1,6 +1,6 @@
 {
   "name": "@niteshxe.dev/express_folder_genrater",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Scaffold Express + Node.js APIs with MongoDB, SQL (Sequelize, Prisma, Knex, TypeORM), or both across minimal, MVC, layered, modular, and production structures.",
   "type": "module",
   "main": "./src/index.js",
